@@ -31,7 +31,7 @@ namespace Qencode.Api.CSharp.Client.Tests
             Assert.Equal("POST", server.LastRequest.Method);
             Assert.Equal("/v1/access_token", server.LastRequest.Path);
             Assert.Equal("test-key-0000", server.LastRequest.Form["api_key"]);
-            Assert.Equal("Qencode .NET API SDK 1.0", server.LastRequest.UserAgent);
+            Assert.Equal("Qencode .NET API SDK 1.0.0", server.LastRequest.UserAgent);
         }
 
         [Fact]
