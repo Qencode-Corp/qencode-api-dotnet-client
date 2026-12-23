@@ -37,6 +37,7 @@ namespace Qencode.Api.CSharp.Client.Tests
         [InlineData("s3://s3.example.com/bucket/video.mp4")]
         [InlineData("ftp://user@example.com/video.mp4")]
         [InlineData("https://example.com/upload_file/video.mp4")]
+        [InlineData("https://example.com/upload_file/folder/video.mp4")]
         [InlineData("https://example.com/get?from=/v1/upload_file/task-1/video.mp4")]
         [InlineData("tus:0123456789abcdef")]
         [InlineData("video.mp4")]

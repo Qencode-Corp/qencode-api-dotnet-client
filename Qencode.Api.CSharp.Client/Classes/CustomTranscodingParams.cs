@@ -19,7 +19,7 @@ namespace Qencode.Api.CSharp.Client.Classes
                 return _source;
 
             }
-            set { _source = StringParser.ConvertSourceToTus(value); }
+            set { _source = StringParser.ConvertUploadUrlToTus(value); }
         }
 
         /// <summary>

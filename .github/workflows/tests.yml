@@ -41,3 +41,8 @@ jobs:
           dotnet-version: 11.0.x
       - run: dotnet build Qencode.Api.CSharp.sln
       - run: dotnet build CustomTranscodingParamsTest
+      # Checks the package metadata. Nothing is published.
+      - run: dotnet pack Qencode.Api.CSharp.Client -o "$RUNNER_TEMP/package"
+      - run: |
+          unzip -l "$RUNNER_TEMP"/package/*.nupkg
+          unzip -p "$RUNNER_TEMP"/package/*.nupkg '*.nuspec'
