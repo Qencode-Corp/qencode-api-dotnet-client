@@ -4,8 +4,28 @@
     <TargetFramework>netstandard2.0</TargetFramework>
   </PropertyGroup>
 
+  <PropertyGroup>
+    <PackageId>Qencode.Api.CSharp.Client</PackageId>
+    <Version>1.0.0</Version>
+    <Title>Qencode API client for .NET</Title>
+    <Description>Client library for the Qencode video transcoding API: create transcoding jobs, upload files and check job status.</Description>
+    <Authors>Qencode</Authors>
+    <Company>Qencode, Corp</Company>
+    <Copyright>Copyright (c) 2019 Qencode, Corp</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://docs.qencode.com</PackageProjectUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>qencode;video;transcoding;encoding;hls;dash</PackageTags>
+    <RepositoryUrl>https://github.com/Qencode-Corp/qencode-api-dotnet-client</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
   <ItemGroup>
-    <PackageReference Include="Newtonsoft.Json" Version="10.0.3" />
+    <None Include="..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageReference Include="TusDotNetClient" Version="1.0.0" />
   </ItemGroup>
 
