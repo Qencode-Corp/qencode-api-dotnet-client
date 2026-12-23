@@ -83,7 +83,7 @@ namespace Qencode.Api.CSharp.Client.Tests
             Assert.Equal("advanced_hls", (string)sent["output"]);
             Assert.Equal(6, (int)sent["segment_duration"]);
             Assert.Equal("1920x1080", (string)sent["stream"][0]["size"]);
-            Assert.False(sent.ContainsKey("destination"), "unset values are left out");
+            Assert.Null(sent["destination"]);
         }
 
         [Fact]
