@@ -6,6 +6,7 @@
 
   <PropertyGroup>
     <PackageId>Qencode.Api.CSharp.Client</PackageId>
+    <Version>1.0.0</Version>
     <Title>Qencode API client for .NET</Title>
     <Description>Client library for the Qencode video transcoding API: create transcoding jobs, upload files and check job status.</Description>
     <Authors>Qencode</Authors>
